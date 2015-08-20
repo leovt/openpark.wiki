@@ -9,4 +9,4 @@ The person sprite is 1.75m = 28px high
 the square tile diagonal is 96px (not shortened) thus 6m.
 the side of the square is then 6m / sqrt(2) = 4.2m
 
-![dimensions](https://raw.githubusercontent.com/leovt/openpark/master/doc/dimensions.svg)
+![dimensions of map tiles](https://github.com/leovt/openpark/blob/master/doc/dimensions.png)
